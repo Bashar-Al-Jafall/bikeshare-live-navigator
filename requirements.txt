@@ -1,0 +1,9 @@
+requests>=2.31
+geopy>=2.4
+python-dotenv>=1.0
+folium>=0.17
+streamlit>=1.50
+streamlit-folium>=0.22
+streamlit-searchbox>=0.1.20
+tzdata>=2024.1
+pytest>=8.0

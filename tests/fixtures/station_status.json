@@ -1,0 +1,18 @@
+{
+  "last_updated": 1796983776,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "stations": [
+      {"station_id": "test_001", "num_bikes_available": 5, "num_docks_available": 15, "is_installed": 1, "is_renting": 1, "is_returning": 1, "last_reported": 1796983776,
+       "num_bikes_available_types": {"classic": 3, "smart": 0, "electric": 2}},
+      {"station_id": "test_002", "num_bikes_available": 0, "num_docks_available": 30, "is_installed": 1, "is_renting": 1, "is_returning": 1, "last_reported": 1796983700,
+       "num_bikes_available_types": {"classic": 0, "smart": 0, "electric": 0}},
+      {"station_id": "test_003", "num_bikes_available": 15, "num_docks_available": 0, "is_installed": 1, "is_renting": 1, "is_returning": 0, "last_reported": 1796983650,
+       "num_bikes_available_types": {"classic": 15, "smart": 0, "electric": 0}},
+      {"station_id": "test_004", "num_bikes_available": 3, "num_docks_available": 7, "is_installed": 0, "is_renting": 0, "is_returning": 0, "last_reported": 1796983600},
+      {"station_id": "test_006", "num_bikes_available": 4, "num_docks_available": 6, "is_installed": 1, "is_renting": 0, "is_returning": 1, "last_reported": 1796983720,
+       "num_bikes_available_types": {"classic": 1, "smart": 0, "electric": 3}}
+    ]
+  }
+}

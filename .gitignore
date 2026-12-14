@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets: never commit the API key
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+
+# Local data and output
+tests/fixtures/live/
+*.html

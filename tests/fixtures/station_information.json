@@ -1,0 +1,15 @@
+{
+  "last_updated": 1796983776,
+  "ttl": 60,
+  "version": "2.3",
+  "data": {
+    "stations": [
+      {"station_id": "test_001", "name": "7th & Flower", "address": "700 Flower St", "lat": 34.04855, "lon": -118.25905},
+      {"station_id": "test_002", "name": "Union Station", "address": "800 N Alameda St", "lat": 34.05661, "lon": -118.23721},
+      {"station_id": "test_003", "name": "Grand Park", "address": "200 N Grand Ave", "lat": 34.05558, "lon": -118.24600},
+      {"station_id": "test_004", "name": "Removed Station", "lat": 34.04400, "lon": -118.25200},
+      {"station_id": "test_005", "name": "Station Without Status", "lat": 34.05000, "lon": -118.25000},
+      {"station_id": "test_006", "name": "Pershing Square", "lat": 34.04891, "lon": -118.25165, "capacity": 12}
+    ]
+  }
+}

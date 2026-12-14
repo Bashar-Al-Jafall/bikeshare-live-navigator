@@ -1,0 +1,25 @@
+# Look of the Streamlit app. Colors match bikeshare_navigator/design.py.
+# Overpass is an open font modeled on Highway Gothic, the US road-sign typeface.
+
+[theme]
+base = "light"
+primaryColor = "#1B7A43"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF1EF"
+textColor = "#1F2A30"
+borderColor = "#D3D9D6"
+linkColor = "#1B7A43"
+greenColor = "#1B7A43"
+font = "Overpass:https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap"
+headingFontWeights = 800
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = false
+paddingTop = "2rem"
+paddingBottom = "2rem"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
