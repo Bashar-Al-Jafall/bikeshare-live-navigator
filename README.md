@@ -9,6 +9,7 @@ Find a Metro Bike Share bike, a free dock or the fastest way across Los Angeles 
 ## What it does
 
 - **Find a bike:** the K nearest stations that have a bike (or an e-bike) available right now.
+- **Find a dock:** the K nearest stations where you can return a bike right now.
 - **Plan a route:** the fastest trip from A to B using only walking and Metro bikes (walk to a station, ride, walk to the goal), compared with walking the whole way.
 - **Live map:** all stations of the network, colored by how many bikes or free docks they have.
 - **Suggestions while typing** for addresses, places and station names.
